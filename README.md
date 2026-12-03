@@ -26,7 +26,7 @@ I specialize in translating business requirements into maintainable software, de
 
 | Engineering experience | Platform users | Transaction success |
 | :---: | :---: | :---: |
-| **6+ years** | **24,000+** | **99.8%** |
+| **6+ years** | **3,000+** | **99.8%** |
 
 *User and transaction metrics relate to Yareema Data Hub.*
 
