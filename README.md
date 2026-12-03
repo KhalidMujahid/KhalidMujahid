@@ -72,6 +72,10 @@ A selection of applications across different industries, highlighting product de
 
 ## GitHub Activity
 
+<p align="center">
+  <img src="./assets/github-stats.svg" alt="GitHub stats: 263 repositories, 120 public, 143 private, 249 non-empty" width="760" />
+</p>
+
 <div align="center">
 
 | Total repositories | Public | Private | Non-empty |
