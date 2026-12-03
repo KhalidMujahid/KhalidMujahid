@@ -82,10 +82,7 @@ A selection of applications across different industries, highlighting product de
 
 </div>
 
-<p align="center">
-  <img width="48%" alt="Public GitHub activity statistics" src="https://github-readme-stats.vercel.app/api?username=KhalidMujahid&show_icons=true&theme=transparent&hide_border=true" />
-  <img width="48%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=KhalidMujahid&theme=transparent&hide_border=true" />
-</p>
+[View contribution activity and history](https://github.com/KhalidMujahid#year-list)
 
 [Explore public repositories](https://github.com/KhalidMujahid?tab=repositories)
 
