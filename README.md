@@ -60,7 +60,7 @@ A selection of applications across different industries, highlighting product de
 | [Argitech Academy](https://academy.argitech.ng) | ICT learning platform with instructor-led classes, course catalogues, online payments and verifiable certificates. | PHP, MySQL, Tailwind CSS, JavaScript |
 | [NextGen Rx](https://nextgenrx.netlify.app) | Pharmacy management software with inventory and sales tracking across web and desktop applications. | React, Supabase, Tailwind CSS, C#, ASP.NET |
 | [Cybercops](https://cybercops.onrender.com) | Cybersecurity operations platform for threat monitoring and incident response. | Node.js, Express.js, PostgreSQL, EJS, Tailwind CSS |
-| [PromiseLand Estate](https://paypromiseland.com) | Real estate platform for property listings, estate management and property transactions. | React, Express.js, MongoDB |
+| [VeriPharm](https://veripharm-otwy.onrender.com) | Pharmaceutical authenticity and traceability platform with QR-based drug verification, batch registration, recalls and blockchain-backed records. | React, Node.js, Express.js, Ethereum / EVM, Solidity |
 | [MESL Foundation](https://meslfoundationoutreach.org) | Digital outreach platform supporting community development and social welfare initiatives. | React, NestJS, PostgreSQL |
 
 ## Professional Experience
